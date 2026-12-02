@@ -17,3 +17,7 @@
 
 - **Windows**: 'Windows의 PC 보호' 창이 뜨면 **추가 정보 → 실행**
 - **macOS**: 열리지 않으면 시스템 설정 → **개인정보 보호 및 보안 → 확인 없이 열기**
+
+### Copyright (c) 2026 Joopjoop-desktop. All Rights Reserved.
+
+[LICENSE](https://github.com/Joopjoop-desktop/moanyang-releases/blob/main/LICENSE)
